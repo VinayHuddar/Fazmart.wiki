@@ -13,4 +13,8 @@ Following are some screenshots from the App.
 
 ### Product Listing Screen and Product Filter Drawer
 
-![Top Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/4.png)   ![Next Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/5.png)
+![Top Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/4.png)   ![Next Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/5.png)   ![Next Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/8.png)
+
+### Product Detail Screen and Cart Screen
+
+![Top Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/8.png)   ![Next Level Categories](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/6.png)
