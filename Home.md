@@ -21,4 +21,4 @@ Following are some screenshots from the App.
 
 ### Cart Screen and Delivery / Payment Screen
 
-![Cart Screen](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/6.png)   ![Delivery / Payment Screen](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/8.png)
+![Cart Screen](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/6.png)   ![Delivery / Payment Screen](https://github.com/VinayHuddar/Fazmart/blob/master/screenshots/9.png)
